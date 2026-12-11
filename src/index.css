@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-serif: "Inria Serif", Georgia, serif;
+  --color-cream: #FAF2E6;
+  --color-cream-card: #fff8ee;
+  --color-ivory: #fffdf9;
+  --color-border-warm: #E5D0B4;
+  --color-cobalt: #163a96;
+  --color-terracotta: #a6160b;
+  --color-forest: #094909;
+  --color-ink: #2C221E;
+  --color-ink-muted: #6A5B53;
+}
+
+@layer base {
+  html {
+    font-family: "Inria Serif", Georgia, serif;
+    background-color: #FAF2E6;
+    color: #2C221E;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes mic-ripple {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+
+.animate-mic-ripple {
+  animation: mic-ripple 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+.animate-mic-ripple-delayed {
+  animation: mic-ripple 2.2s cubic-bezier(0, 0, 0.2, 1) 1.1s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MEXICANADA",
+  "description": "Plataforma modular de punto de venta y cobros con CoDi sin comisiones para comercios mexicanos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
