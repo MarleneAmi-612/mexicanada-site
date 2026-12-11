@@ -1,6 +1,7 @@
 # Mexicanada
 
-Landing page de Mexicanada, hecha con React, TypeScript, Vite y Tailwind CSS.
+Sitio web promocional oficial para MEXICANADA. Landing page hecha con React, TypeScript, Vite y
+Tailwind CSS.
 
 ## Ejecutar localmente
 
