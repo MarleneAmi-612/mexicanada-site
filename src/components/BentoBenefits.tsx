@@ -652,7 +652,7 @@ export const BentoBenefits: React.FC = () => {
 
                 <div className="mt-6 pt-5 border-t border-[#E5D0B4]">
                   <p className="text-xs font-bold text-[#2C221E] mb-3.5">
-                    En la demo actual (4 módulos):
+                    En la demo actual (7 módulos):
                   </p>
                   <div className="space-y-2.5 text-sm">
                     <div className="flex flex-wrap items-center justify-between gap-2 bg-[#fff8ee] border border-[#E5D0B4] rounded-xl px-4 py-2.5">
@@ -675,6 +675,24 @@ export const BentoBenefits: React.FC = () => {
                     </div>
                     <div className="flex flex-wrap items-center justify-between gap-2 bg-[#fff8ee] border border-[#E5D0B4] rounded-xl px-4 py-2">
                       <span className="text-[#2C221E]">Resumen del día</span>
+                      <span className="text-xs text-[#6A5B53] whitespace-nowrap">
+                        ● Vista previa modular
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 bg-[#fff8ee] border border-[#E5D0B4] rounded-xl px-4 py-2">
+                      <span className="text-[#2C221E]">Clientes y fiado</span>
+                      <span className="text-xs text-[#6A5B53] whitespace-nowrap">
+                        ● Vista previa modular
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 bg-[#fff8ee] border border-[#E5D0B4] rounded-xl px-4 py-2">
+                      <span className="text-[#2C221E]">Gastos del negocio</span>
+                      <span className="text-xs text-[#6A5B53] whitespace-nowrap">
+                        ● Vista previa modular
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap items-center justify-between gap-2 bg-[#fff8ee] border border-[#E5D0B4] rounded-xl px-4 py-2">
+                      <span className="text-[#2C221E]">Corte de caja</span>
                       <span className="text-xs text-[#6A5B53] whitespace-nowrap">
                         ● Vista previa modular
                       </span>
